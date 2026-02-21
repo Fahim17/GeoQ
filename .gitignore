@@ -1,0 +1,29 @@
+losses/*.csv
+logs/*.*
+logs/old/*.*
+data/
+dataset/
+CLIP.jpg
+
+# Ignore folder
+__pycache__/
+logs/
+.vscode/
+fig/
+info/
+losses/
+model_weights/
+pre_comp_weights/
+preEmbed/
+rank/
+script_versions/
+fig_alys/
+fig_heat/
+figure/
+random_stuff/
+asset/
+# Ignore files
+models/*.pth
+*.ipynb
+duplicates_full_rows.csv
+temp.py
